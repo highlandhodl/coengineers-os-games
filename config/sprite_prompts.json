@@ -1,0 +1,264 @@
+[
+  {
+    "id": "honeybadger_main",
+    "filename": "honeybadger_spritesheet.png",
+    "category": "heroes",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Copy the EXACT character from the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Character is ONLY ~32 pixels wide x ~48 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours: dark brown, medium brown, cream, black outline, one accent\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 128x128 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny character is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping of heads, feet, arms, or tails\n- Keep character SIZE CONSISTENT across ALL 20 frames - same scale throughout\n\nTHE CHARACTER (COPY EXACTLY FROM REFERENCE):\n- Honey badger standing UPRIGHT on two legs like a human - NEVER on all fours\n- EVERY SINGLE FRAME must show character STANDING UPRIGHT - bipedal stance\n- Dark brown (#5D4422) back and top of head\n- Medium warm brown (#8B6914) main body fur - NOT orange, NOT gold\n- Cream/tan (#D4A574) underbelly and face\n- Black (#000000) 1-pixel outline around entire character\n- Simple black dot eyes\n- Stocky chunky build, arms at sides\n- Small tail visible behind\n\nANIMATION (ALL FRAMES STANDING UPRIGHT):\nRow 1: Walk cycle frames 1-4 (walking on two legs)\nRow 2: Walk cycle frames 5-8 (walking on two legs)\nRow 3: Attack sequence - claw swipe (standing)\nRow 4: Idle stand, jump crouch, jump apex, land\nRow 5: Hurt flinch, knocked back, lying down, sleeping curled",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 128
+  },
+  {
+    "id": "seaturtle",
+    "filename": "seaturtle_spritesheet.png",
+    "category": "heroes",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Character is ONLY ~32 pixels wide x ~48 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 128x128 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny character is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping of heads, feet, arms, or tails\n- Keep character SIZE CONSISTENT across ALL 20 frames - same scale throughout\n\nTHE CHARACTER:\n- Sea turtle standing UPRIGHT on two legs like a human - NEVER swimming or horizontal\n- EVERY SINGLE FRAME must show character STANDING UPRIGHT - bipedal stance\n- Shell: Dark olive brown (#5B6B3D) with tan (#A8956B) pattern\n- Body/flippers: Sea green (#4A7C6F)\n- Underbelly: Cream (#E8DCC8)\n- Black (#000000) 1-pixel outline\n- Simple black dot eyes, wise calm expression\n- Domed shell on back, flippers used as arms\n\nANIMATION (ALL FRAMES STANDING UPRIGHT):\nRow 1: Waddle walk frames 1-4 (walking on two legs)\nRow 2: Waddle walk frames 5-8 (walking on two legs)\nRow 3: Shell defense - retreat into shell, hiding, peek, emerge\nRow 4: Attack - flipper slap sequence (standing)\nRow 5: Hurt, tipping over, on back helpless, resting",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 128
+  },
+  {
+    "id": "penguin",
+    "filename": "penguin_spritesheet.png",
+    "category": "heroes",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Character is ONLY ~32 pixels wide x ~48 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 128x128 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny character is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping of heads, feet, arms, or tails\n- Keep character SIZE CONSISTENT across ALL 20 frames - same scale throughout\n\nTHE CHARACTER:\n- Emperor penguin standing UPRIGHT - tall proud posture\n- EVERY SINGLE FRAME must show character STANDING UPRIGHT\n- Body: Dark blue-black (#2D2926) - NOT pure black\n- Chest/belly: Cream white (#F5EFE0)\n- Feet: Orange (#f7931a)\n- Beak: Orange (#f7931a)\n- Black (#000000) 1-pixel outline\n- Simple black dot eyes\n- Flippers at sides like arms\n\nANIMATION (ALL FRAMES STANDING UPRIGHT):\nRow 1: Classic penguin waddle frames 1-4\nRow 2: Waddle frames 5-8\nRow 3: Belly slide - crouch, launch onto belly, sliding, stop\nRow 4: Attack - flipper strike sequence (standing)\nRow 5: Hurt stumble, falling, on ground, shivering cold",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 128
+  },
+  {
+    "id": "falcon",
+    "filename": "falcon_spritesheet.png",
+    "category": "heroes",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Character is ONLY ~32 pixels wide x ~48 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 128x128 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny character is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping of heads, feet, arms, or tails\n- Keep character SIZE CONSISTENT across ALL 20 frames - same scale throughout\n\nTHE CHARACTER:\n- Peregrine falcon standing UPRIGHT on two legs like a human\n- EVERY SINGLE FRAME must show character STANDING UPRIGHT - bipedal stance\n- Feathers main: Warm brown (#6B5344)\n- Feathers light: Tan (#C4A77D)\n- Chest: Cream with speckles (#F5EFE0)\n- Eye ring: Orange (#f7931a)\n- Black (#000000) 1-pixel outline\n- Sharp focused expression\n- Wings folded at sides when standing\n\nANIMATION (ALL FRAMES STANDING UPRIGHT EXCEPT FLIGHT):\nRow 1: Hop walk frames 1-4 (standing, hopping)\nRow 2: Flight cycle - wings spread, flap up, glide, flap down\nRow 3: Dive attack - crouch, diving stoop, strike, pull up\nRow 4: Talon strike sequence (standing)\nRow 5: Hurt, falling, on ground, perched resting",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 128
+  },
+  {
+    "id": "terminal",
+    "filename": "terminal_spritesheet.png",
+    "category": "enemies",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Enemy is ONLY ~24 pixels wide x ~24 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny enemy is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Evil CRT computer monitor standing UPRIGHT on tiny legs\n- Monitor body: Dark grey (#292524)\n- Screen: Green (#22C55E) with '>_' cursor text\n- Angry pixel eyes above the text (green dots)\n- Small stubby legs underneath - STANDING upright\n- Black (#000000) 1-pixel outline\n- Simple, cute but menacing design\n\nANIMATION:\nRow 1: Walk cycle facing left frames 1-4 (bouncy hop movement)\nRow 2: Walk cycle facing right frames 1-4 (bouncy hop movement)\nRow 3: Idle - screen flicker, cursor blink, scan lines (standing)\nRow 4: Attack - static charge, sparks shoot out, discharge, recover\nRow 5: Death - screen crack, explode, pieces scatter, fade",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "syntax_error",
+    "filename": "syntax_error_spritesheet.png",
+    "category": "enemies",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Enemy is ONLY ~20 pixels wide x ~28 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny enemy is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Anthropomorphic red exclamation mark standing UPRIGHT on small legs\n- Body shape IS the exclamation mark - round dot at bottom, tall rectangle on top\n- Body: Bright red (#EF4444)\n- Angry yellow (#EAB308) pixel eyes on upper portion\n- Small stubby red legs at bottom - STANDING upright\n- Black (#000000) 1-pixel outline\n- Simple angry design\n\nANIMATION:\nRow 1: Walk cycle facing left frames 1-4 (erratic bounce/hop)\nRow 2: Walk cycle facing right frames 1-4 (erratic bounce/hop)\nRow 3: Idle - angry vibrating, pulsing, shake (standing)\nRow 4: Attack - swell up, flash, burst outward, recover\nRow 5: Death - crack, shatter, dissolve into red pixels, fade",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "null_pointer",
+    "filename": "null_pointer_spritesheet.png",
+    "category": "enemies",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Enemy is ONLY ~24 pixels wide x ~28 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Use DITHERING (checkerboard pattern) for ghostly transparency\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny enemy is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Ghostly void creature floating UPRIGHT (humanoid ghost shape)\n- Body: Grey (#78716c) with dithered edges for ghostly look\n- Purple (#8B5CF6) glow outline\n- Empty black (#000000) eye sockets\n- Vaguely humanoid upright ghost shape\n- Floats slightly above ground line\n\nANIMATION:\nRow 1: Float cycle facing left frames 1-4 (drifting movement)\nRow 2: Float cycle facing right frames 1-4 (drifting movement)\nRow 3: Idle float - flickering, phasing in/out (upright)\nRow 4: Attack - lunge forward, strike, phase through, recover\nRow 5: Death - glitch, scatter into void particles, fade",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "infinite_loop",
+    "filename": "infinite_loop_spritesheet.png",
+    "category": "enemies",
+    "reference_image": "raw/honeybadger_spritesheet.png",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference image (reqs/IMG_1729.jpg).\n\nTRUE PIXEL ART RULES:\n- Enemy is ONLY ~24 pixels wide x ~24 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny enemy is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Circular arrow creature (ouroboros eating its tail)\n- Body forms a complete ring/circle shape\n- Teal (#14B8A6) main colour\n- Yellow (#EAB308) arrow markings pointing in spin direction\n- Small angry cartoon face on one segment\n- Black (#000000) 1-pixel outline\n- Spins continuously\n\nANIMATION:\nRow 1: Roll cycle facing left frames 1-4 (spinning while moving)\nRow 2: Roll cycle facing right frames 1-4 (spinning while moving)\nRow 3: Idle spin - rotation frames (stationary spinning)\nRow 4: Attack - tilt, roll forward fast, impact, bounce back\nRow 5: Death - uncoil, break apart, segments scatter, fade",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "hallucinator",
+    "filename": "hallucinator_spritesheet.png",
+    "category": "bosses",
+    "prompt": "TRUE PIXEL ART RULES:\n- Boss is ~64 pixels wide x ~64 pixels tall (larger than normal)\n- You must COUNT every individual square pixel\n- MAXIMUM 8 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 256x256 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n- The boss is CENTERED in each cell\n- IMPORTANT: Boss must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Boss must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Glitching AI brain boss floating UPRIGHT\n- Brain: Purple (#8B5CF6) with darker (#6D28D9) folds\n- 3-5 floating yellow (#EAB308) eyeballs around brain\n- Cyan (#22D3EE) glitch pixel blocks around edges\n- Pink (#EC4899) secondary highlights\n- Black (#000000) 1-pixel outline\n- Surreal unsettling design, floats centered\n\nANIMATION:\nRow 1: Idle float - pulse, eyes scan around\nRow 2: Move - drift with glitch trail\nRow 3: Spawn attack - create fake glowing items\nRow 4: Teleport - glitch apart, reform elsewhere\nRow 5: Hurt/death - static interference, crash",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 256
+  },
+  {
+    "id": "context_overflow",
+    "filename": "context_overflow_spritesheet.png",
+    "category": "bosses",
+    "prompt": "TRUE PIXEL ART RULES:\n- Boss is ~64 pixels wide x ~64 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 6 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 256x256 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n- The boss is CENTERED in each cell\n- IMPORTANT: Boss must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Boss must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Massive swirling data mass boss\n- Amorphous blob shape floating centered\n- Core: Deep purple (#4C1D95)\n- Swirl patterns: Light purple (#A78BFA) pixels\n- Code/text inside: Cream (#F5EFE0) pixel patterns\n- Orange (#f7931a) warning accent pixels\n- Black (#000000) 1-pixel outline\n- Grows larger as it powers up\n\nANIMATION:\nRow 1: Idle - swirling mass animation\nRow 2: Expand - grow progressively larger\nRow 3: Attack - energy wave blast outward\nRow 4: Shrink - collapse when damaged\nRow 5: Death - implode, data scatter, void",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 256
+  },
+  {
+    "id": "gatekeeper",
+    "filename": "gatekeeper_spritesheet.png",
+    "category": "bosses",
+    "prompt": "TRUE PIXEL ART RULES:\n- Boss is ~48 pixels wide x ~72 pixels tall (tall robed figure)\n- You must COUNT every individual square pixel\n- MAXIMUM 7 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 256x256 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n- The boss is CENTERED in each cell\n- IMPORTANT: Boss must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Boss must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Imposing hooded robed figure floating UPRIGHT (final boss)\n- Robes: Dark grey (#374151) with darker (#1F2937) shadows\n- Orange (#f7931a) glowing symbols/runes on robes\n- Orange (#f7931a) glowing eyes under hood\n- Pale grey (#a8a29e) face visible\n- Cream (#E8D5A3) scrolls in hands\n- Black (#000000) 1-pixel outline\n- Floats upright, robes trail down\n\nANIMATION:\nRow 1: Idle hover - robes flow slowly\nRow 2: Taunt - dismissive hand wave, scoff\nRow 3: Attack - throw symbol projectiles\nRow 4: Summon - raise arms, spawn minions\nRow 5: Hurt/death - shocked, barriers shatter, fade",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 256
+  },
+  {
+    "id": "code_orb",
+    "filename": "code_orb_spritesheet.png",
+    "category": "powerups",
+    "prompt": "TRUE PIXEL ART RULES:\n- Item is ONLY ~16 pixels wide x ~16 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n- The tiny item is CENTERED in each cell\n- IMPORTANT: Item must NEVER touch cell borders - leave 15% MARGIN on all sides\n- Item must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE ITEM:\n- Glowing magical orb power-up\n- Inner: Purple (#8B5CF6)\n- Outer ring: Cyan (#22D3EE)\n- White (#FFFFFF) sparkle pixels around edge\n- Simple spherical swirling shape\n- Black (#000000) 1-pixel outline\n\nANIMATION:\nRow 1: Idle float - gentle bob up/down (4 frames)\nRow 2: Spin/rotate animation (4 frames)\nRow 3: Pulsing glow - expand/contract (4 frames)\nRow 4: Activated - bright flash, energy burst (4 frames)\nRow 5: Collected - shrink, burst, particles, gone",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "ai_token",
+    "filename": "ai_token_spritesheet.png",
+    "category": "powerups",
+    "prompt": "TRUE PIXEL ART RULES:\n- Coin is ONLY ~16 pixels wide x ~16 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n- The tiny coin is CENTERED in each cell\n- IMPORTANT: Coin must NEVER touch cell borders - leave 15% MARGIN on all sides\n- Coin must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE ITEM:\n- Classic spinning gold coin like Mario coins\n- Gold (#EAB308) main colour\n- Bright gold (#FDE047) highlight edge\n- Dark gold (#CA8A04) shadow edge\n- Orange (#f7931a) neural network pattern on face\n- Black (#000000) 1-pixel outline\n\nANIMATION:\nRow 1: Spin cycle frames 1-4 (front to edge)\nRow 2: Spin cycle frames 5-8 (edge to back)\nRow 3: Spin cycle frames 9-12 (back to edge)\nRow 4: Spin cycle frames 13-16 (edge to front)\nRow 5: Collected - flash, shrink, sparkle, gone",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "gpu_boost",
+    "filename": "gpu_boost_spritesheet.png",
+    "category": "powerups",
+    "prompt": "TRUE PIXEL ART RULES:\n- Chip is ONLY ~20 pixels wide x ~16 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n- The tiny item is CENTERED in each cell\n- IMPORTANT: Item must NEVER touch cell borders - leave 15% MARGIN on all sides\n- Item must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE ITEM:\n- Circuit chip / GPU power-up\n- Chip body: Green (#22C55E)\n- Circuit traces: Darker green (#16A34A)\n- Gold (#EAB308) pins along edges\n- Orange (#f7931a) flames when boosting\n- Black (#000000) 1-pixel outline\n\nANIMATION:\nRow 1: Idle float - gentle bob (4 frames, no flames)\nRow 2: Idle glow - pulsing green glow (4 frames)\nRow 3: Activating - small flames appear (4 frames)\nRow 4: Active/boost - large flames shooting upward (4 frames)\nRow 5: Collected - flash, shrink, particles, gone",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "health_heart",
+    "filename": "health_heart_spritesheet.png",
+    "category": "powerups",
+    "prompt": "TRUE PIXEL ART RULES:\n- Heart is ONLY ~16 pixels wide x ~14 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n- The tiny heart is CENTERED in each cell\n- IMPORTANT: Heart must NEVER touch cell borders - leave 15% MARGIN on all sides\n- Heart must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE ITEM:\n- Classic heart health pickup like Zelda hearts\n- Red (#EF4444) main colour\n- Dark red (#DC2626) shadow\n- White (#FFFFFF) highlight shine (1-2 pixels)\n- Black (#000000) 1-pixel outline\n- Simple classic heart shape\n\nANIMATION:\nRow 1: Idle float - gentle bob up/down (4 frames)\nRow 2: Heartbeat pulse - small, expand, max, contract\nRow 3: Heartbeat pulse cycle 2 - variation (4 frames)\nRow 4: Sparkle/shine - rotating highlight (4 frames)\nRow 5: Collected - burst outward, sparkle, shrink, gone",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "ground_tiles",
+    "filename": "ground_tileset.png",
+    "category": "tiles",
+    "prompt": "TRUE PIXEL ART RULES:\n- Each tile is EXACTLY 32x32 pixels\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES tilesets from 1990\n\nGRID LAYOUT (CRITICAL):\n- 1 row x 5 columns = 5 separate cells\n- Each cell is 32x32 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n\nTHE TILES:\n- Ground/floor tiles for platformer\n- Surface: Dark grey (#292524)\n- Orange (#f7931a) circuit line details\n- Underground: Darker (#1c1917)\n- Highlights: Medium grey (#44403c)\n- Tech/futuristic aesthetic\n- Must tile seamlessly when placed together\n\nTILE LAYOUT:\n1: Ground left edge (rounded corner)\n2: Ground middle (repeatable)\n3: Ground right edge (rounded corner)\n4: Ground single block (both corners)\n5: Underground solid fill",
+    "rows": 1,
+    "cols": 5,
+    "frame_size": 32
+  },
+  {
+    "id": "platform_tiles",
+    "filename": "platform_tileset.png",
+    "category": "tiles",
+    "prompt": "TRUE PIXEL ART RULES:\n- Each tile is EXACTLY 32x32 pixels\n- You must COUNT every individual square pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES tilesets from 1990\n\nGRID LAYOUT (CRITICAL):\n- 2 rows x 4 columns = 8 separate cells\n- Each cell is 32x32 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n\nTHE TILES:\n- Floating platform tiles\n- Platform: Metallic grey (#44403c)\n- Orange (#f7931a) edge glow accents\n- Dark grey (#292524) panel line details\n- Light grey (#78716c) highlights\n- Row 2 shows crumbling animation frames\n\nTILE LAYOUT:\nRow 1: Platform left, middle (repeatable), right, single\nRow 2: Crumble frames - crack, more cracks, breaking, pieces falling",
+    "rows": 2,
+    "cols": 4,
+    "frame_size": 32
+  },
+  {
+    "id": "hazard_tiles",
+    "filename": "hazard_tileset.png",
+    "category": "tiles",
+    "prompt": "TRUE PIXEL ART RULES:\n- Each tile is EXACTLY 32x32 pixels\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES tilesets from 1990\n\nGRID LAYOUT (CRITICAL):\n- 2 rows x 4 columns = 8 separate cells\n- Each cell is 32x32 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n\nTHE TILES:\n- Hazard/danger tiles\n- Spikes: Orange (#f7931a) on dark (#292524) metal base\n- Timeout zone: Orange (#f7931a) to red (#EF4444) warning\n- Pit: Dark (#1c1917) to black (#000000) void\n- Dangerous warning aesthetic\n\nTILE LAYOUT:\nRow 1: Spikes up, timeout zone low, timeout medium, timeout high\nRow 2: Timeout max danger (red), pit left edge, pit middle, pit right edge",
+    "rows": 2,
+    "cols": 4,
+    "frame_size": 32
+  },
+  {
+    "id": "tech_city_bg",
+    "filename": "tech_city_background.png",
+    "category": "backgrounds",
+    "prompt": "CRITICAL: Create in TRUE pixel art style.\n\nTRUE PIXEL ART RULES:\n- You must COUNT individual pixels in details\n- MAXIMUM 8 colours total for entire background\n- NO gradients, NO anti-aliasing, NO smoothing\n- Each pixel is a solid colour square\n- Like NES or SNES backgrounds from 1990-1995\n\nLAYOUT (CRITICAL):\n- Total size: 1920x1080 pixels\n- 3 horizontal layers stacked vertically\n- Each layer is 1920x360 pixels\n- Draw THICK WHITE HORIZONTAL LINES between each layer\n- Each layer must tile SEAMLESSLY horizontally\n\nTHE BACKGROUND:\n- Tech city / cyberpunk cityscape at night\n- Sky: Dark (#1c1917, #292524)\n- Windows: Orange (#f7931a) small dots/squares\n- Buildings: Dark silhouettes (#292524, #1c1917)\n- Accents: Teal (#14B8A6), green (#22C55E) screens\n- Horizon: Orange (#f7931a) glow\n\nLAYERS:\n1 (top 0-360): Far - dark sky, stars, distant building shapes\n2 (middle 360-720): Mid - server building silhouettes, lit windows\n3 (bottom 720-1080): Near - cables, terminal screens, close detail",
+    "rows": 3,
+    "cols": 1,
+    "frame_size": null,
+    "note": "1920x1080 total, 3 layers 1920x360 each"
+  },
+  {
+    "id": "server_room_bg",
+    "filename": "server_room_background.png",
+    "category": "backgrounds",
+    "prompt": "CRITICAL: Create in TRUE pixel art style.\n\nTRUE PIXEL ART RULES:\n- You must COUNT individual pixels in details\n- MAXIMUM 8 colours total for entire background\n- NO gradients, NO anti-aliasing, NO smoothing\n- Each pixel is a solid colour square\n- Like NES or SNES backgrounds from 1990-1995\n\nLAYOUT (CRITICAL):\n- Total size: 1920x1080 pixels\n- 3 horizontal layers stacked vertically\n- Each layer is 1920x360 pixels\n- Draw THICK WHITE HORIZONTAL LINES between each layer\n- Each layer must tile SEAMLESSLY horizontally\n\nTHE BACKGROUND:\n- Server room / data center interior\n- Dark: (#1c1917, #292524) main tones\n- Server racks: Grey (#44403c) metal\n- Screens: Green (#22C55E) terminal glow\n- Status lights: Orange (#f7931a), red (#EF4444) dots\n- Cables: Dark with coloured accents\n\nLAYERS:\n1 (top 0-360): Far - distant racks fading to dark, blinking lights\n2 (middle 360-720): Mid - closer racks with green screens, cables\n3 (bottom 720-1080): Near - foreground terminals, loose cables, sparks",
+    "rows": 3,
+    "cols": 1,
+    "frame_size": null,
+    "note": "1920x1080 total, 3 layers 1920x360 each"
+  },
+  {
+    "id": "boss_arena_bg",
+    "filename": "boss_arena_background.png",
+    "category": "backgrounds",
+    "prompt": "CRITICAL: Create in TRUE pixel art style.\n\nTRUE PIXEL ART RULES:\n- You must COUNT individual pixels in details\n- MAXIMUM 8 colours total for entire background\n- NO gradients, NO anti-aliasing, NO smoothing\n- Each pixel is a solid colour square\n- Like NES or SNES backgrounds from 1990-1995\n\nLAYOUT (CRITICAL):\n- Total size: 1920x1080 pixels\n- 3 horizontal layers stacked vertically\n- Each layer is 1920x360 pixels\n- Draw THICK WHITE HORIZONTAL LINES between each layer\n- Each layer must tile SEAMLESSLY horizontally\n\nTHE BACKGROUND:\n- Boss arena / void space dramatic setting\n- Void: Deep purple (#0F0B24), dark (#1c1917)\n- Energy barriers: Orange (#f7931a) vertical lines\n- Data streams: Cyan (#22D3EE) horizontal flows\n- Glow accents: Purple (#8B5CF6)\n- Ominous dramatic atmosphere\n\nLAYERS:\n1 (top 0-360): Far - swirling void, distant code patterns, purple glow\n2 (middle 360-720): Mid - floating platform silhouettes, energy barriers\n3 (bottom 720-1080): Near - close energy effects, particles, framing",
+    "rows": 3,
+    "cols": 1,
+    "frame_size": null,
+    "note": "1920x1080 total, 3 layers 1920x360 each"
+  },
+  {
+    "id": "health_bar_ui",
+    "filename": "health_bar_ui.png",
+    "category": "ui",
+    "prompt": "TRUE PIXEL ART RULES:\n- Each segment is EXACTLY 32x16 pixels\n- You must COUNT every pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing\n- Each pixel is a solid colour square\n- Like NES health bars\n\nGRID LAYOUT (CRITICAL):\n- 1 row x 4 columns = 4 separate cells\n- Each cell is 32x16 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n\nTHE UI:\n- Health bar segments\n- Full: Red (#EF4444) with white (#FFFFFF) shine pixel\n- Border: Orange (#f7931a)\n- Empty: Dark grey (#292524)\n- Warning: Red/orange flashing state\n\nSEGMENTS:\n1: Full segment (red with shine)\n2: Middle segment (red)\n3: Empty segment (dark grey)\n4: Warning flash state (orange/red)",
+    "rows": 1,
+    "cols": 4,
+    "frame_size": null,
+    "note": "32x16 pixels per segment"
+  },
+  {
+    "id": "score_digits_ui",
+    "filename": "score_digits_ui.png",
+    "category": "ui",
+    "prompt": "TRUE PIXEL ART RULES:\n- Each digit is EXACTLY 16x24 pixels\n- You must COUNT every pixel\n- MAXIMUM 4 colours total\n- NO gradients, NO anti-aliasing, NO smoothing\n- Each pixel is a solid colour square\n- Like arcade game score numbers\n\nGRID LAYOUT (CRITICAL):\n- 1 row x 11 columns = 11 separate cells\n- Each cell is 16x24 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n\nTHE UI:\n- Score display number font 0-9 plus coin\n- Numbers: Orange (#f7931a)\n- Highlight: White (#FFFFFF) edge pixels\n- Shadow: Dark (#292524) offset pixels\n- Coin: Gold (#EAB308)\n- Bold readable arcade font style\n\nDIGITS (left to right):\n0, 1, 2, 3, 4, 5, 6, 7, 8, 9, coin icon",
+    "rows": 1,
+    "cols": 11,
+    "frame_size": null,
+    "note": "16x24 pixels per digit"
+  },
+  {
+    "id": "menu_buttons_ui",
+    "filename": "menu_buttons_ui.png",
+    "category": "ui",
+    "prompt": "TRUE PIXEL ART RULES:\n- Each button is EXACTLY 96x32 pixels\n- You must COUNT every pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing\n- Each pixel is a solid colour square\n- Like retro game menu buttons\n\nGRID LAYOUT (CRITICAL):\n- 2 rows x 4 columns = 8 separate cells\n- Each cell is 96x32 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background\n\nTHE UI:\n- Menu buttons with normal and hover states\n- Active/hover: Orange (#f7931a)\n- Inactive: Grey (#44403c)\n- Text: White (#FFFFFF) pixel font\n- Button background: Dark (#292524)\n- Pressed: Darker orange (#e8850f)\n\nBUTTONS:\nRow 1 (normal grey): PLAY, PAUSE, RESTART, QUIT\nRow 2 (hover orange): PLAY, PAUSE, RESTART, QUIT",
+    "rows": 2,
+    "cols": 4,
+    "frame_size": null,
+    "note": "96x32 pixels per button"
+  },
+  {
+    "id": "title_elements_ui",
+    "filename": "title_elements_ui.png",
+    "category": "ui",
+    "prompt": "CRITICAL: Create in TRUE pixel art style.\n\nTRUE PIXEL ART RULES:\n- You must COUNT every pixel\n- MAXIMUM 8 colours total\n- NO gradients, NO anti-aliasing, NO smoothing\n- Each pixel is a solid colour square\n- Like retro game title screens\n\nLAYOUT (CRITICAL):\n- Multiple elements stacked vertically with THICK WHITE LINES between\n- Total height approximately 512 pixels\n- PURE WHITE (#FFFFFF) backgrounds - NOT graph paper\n\nTHE UI:\n- Title screen elements\n- Logo: Orange (#f7931a) main, purple (#8B5CF6) accent\n- Text: White (#FFFFFF)\n- Background: Dark (#1c1917)\n- Heroes use their character colour palettes\n\nELEMENTS:\n1. COENGINEERS logo (512x128) - bold chunky pixel font with honey badger silhouette\n2. PRESS START text (384x32) - 2 frames side by side for blink animation\n3. Hero group pose (512x256) - all 4 heroes standing UPRIGHT together heroically, honey badger center front",
+    "rows": 1,
+    "cols": 1,
+    "frame_size": null,
+    "note": "Multiple elements - logo, press start, group pose"
+  },
+  {
+    "id": "time_enemy",
+    "filename": "time_spritesheet.png",
+    "category": "enemies",
+    "reference_image": "assets/characters/enemies/fud/fud_01_idle.png",
+    "concept": "TIME represents the excuse 'I don't have time to learn AI' - a menacing anthropomorphic clock that blocks HODL's progress and drains motivation",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference enemy sprites (FUD, Terminal, Status Quo).\n\nTRUE PIXEL ART RULES:\n- Enemy is ONLY ~24 pixels wide x ~28 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny enemy is CENTERED in each cell\n- IMPORTANT: Character must NEVER touch or cross cell borders - leave 15% MARGIN on all sides\n- Character must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE CHARACTER:\n- Anthropomorphic angry stopwatch/clock standing UPRIGHT on tiny stubby legs\n- Round clock face body with angry expression - furrowed brow, scowling mouth\n- Body: Dark grey (#44403c) metal clock casing\n- Clock face: Cream (#F5EFE0) with orange (#f7931a) hour/minute hands\n- Angry red (#EF4444) pixel eyes above the clock hands\n- Small winding crown on top like a stopwatch\n- Tiny dark grey (#292524) stubby legs at bottom - STANDING upright\n- Black (#000000) 1-pixel outline around entire character\n- Clock hands MOVE in different positions across frames to show ticking\n- Menacing, oppressive design - represents wasted time and procrastination\n\nANIMATION:\nRow 1: Walk cycle facing left frames 1-4 (wobbling hop, hands tick between frames)\nRow 2: Walk cycle facing right frames 1-4 (wobbling hop, hands tick between frames)\nRow 3: Idle standing - clock hands ticking through positions, angry pulsing (4 frames)\nRow 4: Attack - wind up (crown spins), time freeze wave expands outward, recover (slowing effect)\nRow 5: Death - crack across face, hands spin wildly, shatter into pieces, fade to dust",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  },
+  {
+    "id": "prompt_pickup",
+    "filename": "prompt_spritesheet.png",
+    "category": "powerups",
+    "reference_image": "assets/items/health_heart/small-heart.png",
+    "concept": "PROMPT is a collectible that makes HODL smarter at AI - represents learning prompts, gaining knowledge, and levelling up AI skills",
+    "prompt": "CRITICAL: Match the EXACT pixel art style of the reference powerup sprites (health_heart, code_orb, ai_token).\n\nTRUE PIXEL ART RULES:\n- Item is ONLY ~18 pixels wide x ~16 pixels tall\n- You must COUNT every individual square pixel\n- MAXIMUM 5 colours total\n- NO gradients, NO anti-aliasing, NO smoothing, NO blur\n- Each pixel is a solid colour square with hard edges\n- Like NES or early SNES sprites from 1990\n\nGRID LAYOUT (CRITICAL):\n- 5 rows x 4 columns = 20 separate cells\n- Each cell is 64x64 pixels\n- Draw THICK WHITE LINES (4px) between each cell to clearly separate them\n- Each cell has PURE WHITE (#FFFFFF) background - NOT graph paper\n- The tiny item is CENTERED in each cell\n- IMPORTANT: Item must NEVER touch cell borders - leave 15% MARGIN on all sides\n- Item must FIT ENTIRELY within each cell - no clipping\n- Keep SIZE CONSISTENT across ALL frames\n\nTHE ITEM:\n- Speech bubble / chat prompt shape - rounded rectangle with small tail pointing down-left\n- Represents an AI prompt that teaches HODL new skills\n- Bubble body: Orange (#f7931a) main colour - CoEngineers brand\n- Inner highlight: Bright orange (#ffaa33) shine pixels (1-2 pixels)\n- Text inside: Cyan (#22D3EE) '>_' cursor symbol (like terminal prompt)\n- Outer glow: Purple (#8B5CF6) pixel sparkles around edges\n- Black (#000000) 1-pixel outline\n- Friendly, inviting, knowledge-filled design\n- Floats and bobs gently, radiates wisdom\n\nANIMATION:\nRow 1: Idle float - gentle bob up/down, cursor blinks (4 frames)\nRow 2: Glow pulse - purple sparkles rotate around bubble (4 frames)\nRow 3: Activated - bubble expands slightly, glows brighter, text appears clearer (4 frames)\nRow 4: Knowledge burst - rays of light emanate outward, wisdom particles (4 frames)\nRow 5: Collected - bubble pops with sparkles, text floats up, shrinks to HODL, gone",
+    "rows": 5,
+    "cols": 4,
+    "frame_size": 64
+  }
+]

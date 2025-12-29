@@ -1,0 +1,77 @@
+[
+  {
+    "filename": "player/jump.mp3",
+    "prompt": "Classic 8-bit video game jump sound effect, springy bouncy boing, retro platformer style, short and punchy, Nintendo-like",
+    "duration": 0.5
+  },
+  {
+    "filename": "player/land.mp3",
+    "prompt": "Soft landing thud sound effect, 16-bit game style, feet hitting ground, subtle impact, not too heavy",
+    "duration": 0.5
+  },
+  {
+    "filename": "player/attack.mp3",
+    "prompt": "Quick whoosh slash attack sound effect, retro video game style, sharp swipe, claw strike, 16-bit",
+    "duration": 0.5
+  },
+  {
+    "filename": "player/hurt.mp3",
+    "prompt": "8-bit video game damage sound effect, player hit, ouch bleep, retro pain sound, short",
+    "duration": 0.5
+  },
+  {
+    "filename": "player/death.mp3",
+    "prompt": "Retro video game death sound effect, descending notes, failure jingle, 16-bit style, sad but short",
+    "duration": 1.0
+  },
+  {
+    "filename": "enemies/hit.mp3",
+    "prompt": "Enemy hit impact sound effect, 8-bit style, satisfying punch, retro game damage",
+    "duration": 0.5
+  },
+  {
+    "filename": "enemies/death.mp3",
+    "prompt": "Retro enemy defeat sound effect, pop explosion, 16-bit style, satisfying destruction",
+    "duration": 0.5
+  },
+  {
+    "filename": "items/collect_token.mp3",
+    "prompt": "Coin collect ding sound effect, 8-bit style, satisfying chime, classic pickup sound, Nintendo-like",
+    "duration": 0.5
+  },
+  {
+    "filename": "items/collect_powerup.mp3",
+    "prompt": "Power up collect sound effect, ascending magical notes, retro game style, upgrade chime",
+    "duration": 0.5
+  },
+  {
+    "filename": "items/health_restore.mp3",
+    "prompt": "Health restore sound effect, gentle healing chime, 16-bit style, positive recovery sound",
+    "duration": 0.5
+  },
+  {
+    "filename": "ui/menu_select.mp3",
+    "prompt": "Menu cursor move sound effect, subtle blip, retro UI navigation, 8-bit click",
+    "duration": 0.5
+  },
+  {
+    "filename": "ui/menu_confirm.mp3",
+    "prompt": "Menu confirm selection sound effect, positive beep, 8-bit style, button press, satisfying",
+    "duration": 0.5
+  },
+  {
+    "filename": "ui/pause.mp3",
+    "prompt": "Game pause sound effect, retro style, time stop, 16-bit freeze moment",
+    "duration": 0.5
+  },
+  {
+    "filename": "ui/game_over.mp3",
+    "prompt": "Game over sting sound effect, sad descending notes, 16-bit style, failure jingle",
+    "duration": 1.5
+  },
+  {
+    "filename": "ui/victory.mp3",
+    "prompt": "Victory fanfare sound effect, triumphant ascending notes, 16-bit celebration, short but heroic",
+    "duration": 2.0
+  }
+]

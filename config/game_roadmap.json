@@ -1,0 +1,197 @@
+{
+  "project": "CoEngineers Retro Games Collection",
+  "version": "1.0.0",
+  "games": [
+    {
+      "id": 1,
+      "name": "Pong",
+      "difficulty": "beginner",
+      "estimatedComplexity": 1,
+      "description": "Classic 2-player paddle game - perfect starting point",
+      "coreFeatures": ["paddle movement", "ball physics", "score tracking"],
+      "coengineersTheme": "Debug Pong - deflect bug reports"
+    },
+    {
+      "id": 2,
+      "name": "Space Invaders",
+      "difficulty": "beginner",
+      "estimatedComplexity": 2,
+      "description": "Defend against waves of descending aliens",
+      "coreFeatures": ["enemy waves", "shooting", "shields", "increasing difficulty"],
+      "coengineersTheme": "Syntax Invaders - shoot down code errors"
+    },
+    {
+      "id": 3,
+      "name": "Snake",
+      "difficulty": "beginner",
+      "estimatedComplexity": 1,
+      "description": "Grow your snake by eating food without hitting yourself",
+      "coreFeatures": ["grid movement", "growing tail", "collision detection"],
+      "coengineersTheme": "Linked List - collect nodes, don't crash"
+    },
+    {
+      "id": 4,
+      "name": "Mario",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 4,
+      "description": "Side-scrolling platformer with your animal heroes",
+      "coreFeatures": ["platforming", "enemies", "power-ups", "level progression"],
+      "coengineersTheme": "CoEngineers Platformer - use existing sprites!",
+      "assetsReady": true
+    },
+    {
+      "id": 5,
+      "name": "Totally Rad",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 4,
+      "description": "Action platformer with magic/special abilities",
+      "coreFeatures": ["transformation powers", "boss battles", "side-scrolling action"],
+      "coengineersTheme": "Totally Coded - transform between animal heroes"
+    },
+    {
+      "id": 6,
+      "name": "Duck Hunt",
+      "difficulty": "beginner",
+      "estimatedComplexity": 2,
+      "description": "Shooting gallery with flying targets",
+      "coreFeatures": ["mouse/pointer aiming", "moving targets", "round system"],
+      "coengineersTheme": "Bug Hunt - click to squash bugs"
+    },
+    {
+      "id": 7,
+      "name": "Donkey Kong",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 3,
+      "description": "Climb platforms while avoiding obstacles",
+      "coreFeatures": ["ladder climbing", "barrel dodging", "rescue mission"],
+      "coengineersTheme": "Stack Overflow - climb the server racks"
+    },
+    {
+      "id": 8,
+      "name": "Sonic",
+      "difficulty": "advanced",
+      "estimatedComplexity": 5,
+      "description": "High-speed platformer with loops and momentum",
+      "coreFeatures": ["speed physics", "loop-de-loops", "ring collection", "spin dash"],
+      "coengineersTheme": "Falcon Rush - use falcon's speed abilities"
+    },
+    {
+      "id": 9,
+      "name": "Alien Storm",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 4,
+      "description": "Side-scrolling beat 'em up with aliens",
+      "coreFeatures": ["beat 'em up combat", "special moves", "co-op potential"],
+      "coengineersTheme": "Error Storm - punch through system errors"
+    },
+    {
+      "id": 10,
+      "name": "Punch Out",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 3,
+      "description": "Boxing game with pattern-based opponents",
+      "coreFeatures": ["timing-based combat", "dodge/block", "opponent patterns"],
+      "coengineersTheme": "Debug Out - fight boss bugs with attack patterns"
+    },
+    {
+      "id": 11,
+      "name": "Mario Kart",
+      "difficulty": "advanced",
+      "estimatedComplexity": 5,
+      "description": "Kart racing with items and tracks",
+      "coreFeatures": ["racing physics", "item pickups", "track design", "AI racers"],
+      "coengineersTheme": "Code Kart - race through circuit board tracks"
+    },
+    {
+      "id": 12,
+      "name": "Lemmings",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 4,
+      "description": "Guide mindless creatures to safety with abilities",
+      "coreFeatures": ["path manipulation", "ability assignment", "puzzle solving"],
+      "coengineersTheme": "Threads - guide processes to completion"
+    },
+    {
+      "id": 13,
+      "name": "Micro Machines",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 4,
+      "description": "Top-down racing on household surfaces",
+      "coreFeatures": ["top-down racing", "creative tracks", "multiplayer"],
+      "coengineersTheme": "Micro Chips - race on motherboard tracks"
+    },
+    {
+      "id": 14,
+      "name": "Chip and Dale",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 4,
+      "description": "Co-op platformer with item throwing",
+      "coreFeatures": ["co-op gameplay", "item throwing", "boss battles"],
+      "coengineersTheme": "Pair Programming - 2-player co-op with animal heroes"
+    },
+    {
+      "id": 15,
+      "name": "Tetris",
+      "difficulty": "beginner",
+      "estimatedComplexity": 2,
+      "description": "Classic falling block puzzle",
+      "coreFeatures": ["piece rotation", "line clearing", "increasing speed"],
+      "coengineersTheme": "Stack Blocks - arrange code blocks"
+    },
+    {
+      "id": 16,
+      "name": "Breakout",
+      "difficulty": "beginner",
+      "estimatedComplexity": 2,
+      "description": "Paddle and ball brick breaker",
+      "coreFeatures": ["ball physics", "brick patterns", "power-ups"],
+      "coengineersTheme": "Firewall Breaker - break through security layers"
+    },
+    {
+      "id": 17,
+      "name": "Frogger",
+      "difficulty": "beginner",
+      "estimatedComplexity": 2,
+      "description": "Cross traffic and rivers to reach home",
+      "coreFeatures": ["lane crossing", "timing", "safe zones"],
+      "coengineersTheme": "Packet Frogger - guide data packets to destination"
+    },
+    {
+      "id": 18,
+      "name": "Bomberman",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 3,
+      "description": "Maze bomber with power-ups and multiplayer",
+      "coreFeatures": ["bomb placement", "maze destruction", "power-ups", "multiplayer"],
+      "coengineersTheme": "Exception Bomber - clear corrupted data"
+    },
+    {
+      "id": 19,
+      "name": "Contra",
+      "difficulty": "intermediate",
+      "estimatedComplexity": 4,
+      "description": "Run and gun action with weapon upgrades",
+      "coreFeatures": ["shooting", "platforming", "weapon power-ups", "co-op"],
+      "coengineersTheme": "Compile Contra - blast through build errors"
+    },
+    {
+      "id": 20,
+      "name": "Flappy Bird",
+      "difficulty": "beginner",
+      "estimatedComplexity": 1,
+      "description": "One-button tap to fly through pipes",
+      "coreFeatures": ["simple controls", "procedural obstacles", "high score"],
+      "coengineersTheme": "Flappy Falcon - fly through server gaps"
+    }
+  ],
+  "recommendedOrder": {
+    "phase1_fundamentals": [1, 2, 3, 15, 16, 20],
+    "phase2_platformers": [4, 5, 6, 7],
+    "phase3_action": [8, 9, 10, 19],
+    "phase4_advanced": [11, 12, 13, 14, 17, 18]
+  },
+  "notes": {
+    "assetsAvailable": "Mario/platformer assets are ready in games/assets/",
+    "suggestion": "Start with Pong to learn the game loop, then Space Invaders for enemy waves, then Snake for grid movement - these build skills for the platformer"
+  }
+}

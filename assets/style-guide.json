@@ -1,0 +1,80 @@
+{
+  "version": "1.0.0",
+  "project": "CoEngineers Retro Games",
+  "aesthetic": {
+    "era": "16-bit",
+    "style": "SNES/Genesis",
+    "pixel_density": "visible pixels, no anti-aliasing"
+  },
+  "colours": {
+    "primary": {
+      "bitcoin_orange": "#f7931a",
+      "orange_hover": "#ffaa33",
+      "orange_dark": "#e8850f",
+      "orange_low": "#402806"
+    },
+    "secondary": {
+      "purple": "#8B5CF6",
+      "purple_light": "#A78BFA",
+      "purple_dark": "#6D28D9"
+    },
+    "tertiary": {
+      "green": "#22C55E",
+      "green_light": "#4ADE80",
+      "green_dark": "#16A34A"
+    },
+    "neutral": {
+      "dark_bg": "#1c1917",
+      "nav_bg": "#292524",
+      "hairline": "#44403c",
+      "gray_4": "#a8a29e",
+      "gray_5": "#78716c",
+      "white": "#fafaf9"
+    },
+    "honey_badger": {
+      "fur_brown": "#8B6914",
+      "fur_cream": "#E8D5A3",
+      "fur_dark": "#4A3810",
+      "claw_orange": "#f7931a"
+    }
+  },
+  "sprites": {
+    "heroes": {
+      "size": [128, 128],
+      "outline": "black",
+      "style": "side view, consistent baseline"
+    },
+    "enemies": {
+      "size": [64, 64],
+      "outline": "black",
+      "style": "side view facing left"
+    },
+    "bosses": {
+      "size": [256, 256],
+      "outline": "black",
+      "style": "front or side view"
+    },
+    "powerups": {
+      "size": [64, 64],
+      "outline": "black",
+      "style": "centered"
+    },
+    "tiles": {
+      "size": [32, 32],
+      "outline": "subtle",
+      "style": "tileable"
+    }
+  },
+  "audio": {
+    "sfx": {
+      "format": "mp3",
+      "max_duration": 2,
+      "style": "8-bit/16-bit retro"
+    },
+    "music": {
+      "format": "mp3",
+      "style": "16-bit chiptune",
+      "loop": true
+    }
+  }
+}

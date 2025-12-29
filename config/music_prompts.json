@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "title_theme.mp3",
+    "prompt": "Upbeat 16-bit chiptune title screen music, SNES style, heroic and inviting melody, catchy hook, seamless loop, retro video game soundtrack, energetic but not overwhelming, suitable for menu screen",
+    "duration": 60
+  },
+  {
+    "filename": "level_01.mp3",
+    "prompt": "Energetic retro platformer background music, 16-bit Sega Genesis style, adventure theme, medium tempo, driving beat, memorable melody, seamless loop, video game soundtrack, action-oriented",
+    "duration": 90
+  },
+  {
+    "filename": "level_02.mp3",
+    "prompt": "Fast-paced retro video game music, 16-bit style, intense platforming action, higher tempo, urgent energy, seamless loop, chiptune, more challenging level feel, building intensity",
+    "duration": 90
+  },
+  {
+    "filename": "boss_theme.mp3",
+    "prompt": "Dramatic boss battle music, 16-bit retro style, tense and urgent, heavy drums, intimidating melody, seamless loop, video game boss fight soundtrack, epic confrontation feel",
+    "duration": 60
+  },
+  {
+    "filename": "victory.mp3",
+    "prompt": "Triumphant victory fanfare music, 16-bit retro style, celebration melody, heroic achievement, short jingle, level complete sound, satisfying conclusion",
+    "duration": 15
+  },
+  {
+    "filename": "game_over.mp3",
+    "prompt": "Sad game over music, 16-bit retro style, melancholic short melody, failure theme, somber but not depressing, brief jingle",
+    "duration": 10
+  }
+]
